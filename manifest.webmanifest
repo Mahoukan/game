@@ -1,0 +1,84 @@
+{
+  "name": "Zenith Axiom",
+  "short_name": "Zenith Axiom",
+  "id": "com.mahoukan.zenithaxiom",
+  "description": "Zenith Axiom is a fast-paced arcade space shooter where survival is your only objective.\n\nPilot your ship through endless waves of increasingly dangerous enemies, earning credits for every enemy destroyed. Spend those credits in the shop to upgrade your arsenal, increasing your weapons' damage and fire rate to keep up with the growing threat.\n\nChoose from four distinct weapon systems:\n\nCannons – rapid-fire and reliable\nPlasma Blasters – slower shots with greater power\nMissile Launchers – explosive, high-impact attacks\nDestructor Ray – devastating damage at the cost of a slow fire rate\nMaster the unique movement system, dodge incoming attacks, and decide when to invest in upgrades to maximize your chances of survival.\n\nEndless gameplay\nMultiple weapons with unique strengths\nUpgrade system for damage and fire rate\nKeyboard and mobile support\nSimple to learn, challenging to master\nHow long can you survive before the galaxy overwhelms you?\n\nOther versions:\n\nIn-Web: jubislayer.itch.io/zenith-axiom\n\nAndroid: jubislayer.itch.io/zenith-axiom---android-version\n\nDesktop: jubislayer.itch.io/zenith-axiom---desktop-version\n\nAcknowledgements: Thank you to these following creators who provided the assets\n\nShip assets from zintoki\n\nSound/Music assets from alkakrab - itch.io\n\nEnemy Assets from Foozle - itch.io\n\nBackgrounds from Screaming Brain Studios - itch.io",
+  "orientation": "any",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": [{
+        "src": "40b1b9261af6190dcfe7ce00b5598b6c43a4e6d4729416442ebafb5809a9ca82-ios-icon-20.png",
+        "sizes": "20x20"
+      },{
+        "src": "d52da1cb225084b9afe630d83f258d97a00e7feb9afbd6aa825f9d3e8a6349d2-ios-icon-29.png",
+        "sizes": "29x29"
+      },{
+        "src": "a47dc73f15940c48e85d8d54b8d39e94f01f479631bc5fd90e9735422d0555e4-android-icon-36.png",
+        "sizes": "36x36"
+      },{
+        "src": "415048817aae3637871ecaf6c7088f0e4e29307a6b77653bd1ed4bbb344facf2-ios-icon-40.png",
+        "sizes": "40x40"
+      },{
+        "src": "38acacb14d956ce2a8684ada72a04b614218412aafbeca1a0301ef80a5e6ec39-android-icon-48.png",
+        "sizes": "48x48"
+      },{
+        "src": "0e410cf57bb0e7194bbb5eae6176d93d587a311f326aa5806cf9f3d6e672d5ff-ios-icon-50.png",
+        "sizes": "50x50"
+      },{
+        "src": "f3a067b8e8449a246a70a788f0493e75b515e7ad978f7ddf0fc90a228f671c4e-ios-icon-57.png",
+        "sizes": "57x57"
+      },{
+        "src": "ff147cc126acdaede4374d08350f2d76c47f422b5ce08b758cb7ce4b7f63d414-ios-icon-58.png",
+        "sizes": "58x58"
+      },{
+        "src": "c9ef8f0f96b1fed870a80e41fdef57da77fefa90b6c55640e20a8534be57c7d4-ios-icon-60.png",
+        "sizes": "60x60"
+      },{
+        "src": "93213d77020b3c78d0cb84e9b408076a85b73da56660c1ce1a7767f50df9be56-android-icon-72.png",
+        "sizes": "72x72"
+      },{
+        "src": "93e8ffb6b299182961848b2afd3d1883f9c66fef1e1e32d5cfc163a38732f6a3-ios-icon-76.png",
+        "sizes": "76x76"
+      },{
+        "src": "5ec153e7d734f231ea59e0001cafa8bc9270a821c4f6cffa32fc4761f3220950-ios-icon-80.png",
+        "sizes": "80x80"
+      },{
+        "src": "3db0f516f5f8e63f33fc468fed0691086adbd03cc29505e61f8b937f3612af61-ios-icon-87.png",
+        "sizes": "87x87"
+      },{
+        "src": "0fb0b3a6157b868d856b586f30f0c6ee01722e4902e34380e4d92c732556b055-android-icon-96.png",
+        "sizes": "96x96"
+      },{
+        "src": "c9a03a220692ceb3d49613ceb9d2c5f833db2465612f56c07bd80ad20bb8b9be-ios-icon-100.png",
+        "sizes": "100x100"
+      },{
+        "src": "9a0e515eb896001bedd1dbb1af28dcd0a5feaa6d720cb4aef8adb302c86e5bf2-ios-icon-114.png",
+        "sizes": "114x114"
+      },{
+        "src": "899b4bf431625ad89314ca83a590c75cc9b0853fdcb298cc561ac6370b82243f-ios-icon-120.png",
+        "sizes": "120x120"
+      },{
+        "src": "dc6b4fc02627c7adeebba33be7892bd5fda7922650e03225ca336f1ebef28e33-android-icon-144.png",
+        "sizes": "144x144"
+      },{
+        "src": "76bccfd8e42c044b442e0b3f93e5e61207f4fed5b45ec1ac062075818ea65ddb-ios-icon-152.png",
+        "sizes": "152x152"
+      },{
+        "src": "12d7214e62aedfa5d153f9cd04f81ddbf31f9e9d515884c5812b06f7ec249532-ios-icon-167.png",
+        "sizes": "167x167"
+      },{
+        "src": "61ea439ff2a13e69cc2f531594835a292fb3278c7fb91c516d7d210f6c05b97f-ios-icon-180.png",
+        "sizes": "180x180"
+      },{
+        "src": "03fc8df9e35823f85d289e857d16bda3821a6b63fc36d6e191ef14a878a98cdd-android-icon-192.png",
+        "sizes": "192x192"
+      },{
+        "src": "ea227c0945cbb72b6f4605e8a9a4c1b11106f9d2a6f2f83ee4298a34276b42d4-desktop-icon-512.png",
+        "sizes": "512x512"
+      },{
+        "src": "17b98730b34b3a07344ba153e02b7d65bbf80d1c6340db92b6e31459bcdf7e25-ios-icon-1024.png",
+        "sizes": "1024x1024"
+      }]
+}
